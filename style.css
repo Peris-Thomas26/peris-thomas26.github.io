@@ -251,3 +251,17 @@ section.where{padding:0}.where p{margin-bottom:16px;font-size:18px}
 @media(max-width:820px){.where .belt img,.where .belt a{height:54px}.belt.run ul{animation-duration:34s}}
 .lab span{display:block;line-height:1.25}
 @media(min-width:1001px){.pg.t .grid,.pg.f .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pg.t .cv,.pg.f .cv{aspect-ratio:16/9}}
+
+/* ---- blurred background. Change the two numbers to adjust strength ---- */
+#field{filter:blur(3px);opacity:.8}
+/* ---- GitHub ---- */
+.gh{width:20px;height:20px;fill:currentColor;stroke:none;flex:none}.btn .gh{margin-right:8px}.vw{width:100%}.vw .ghb{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--mist)}.vw .ghb svg,.tile:hover .vw .ghb svg{width:18px;height:18px;transform:none}
+.allgh{margin-top:28px}.allgh .btn{background:var(--panel);color:#fff;border-color:#fff}.allgh .btn:hover{background:#30366a}
+.foot .links{display:flex;flex-wrap:wrap;gap:6px 24px}.foot .links a{display:inline-flex;align-items:center;gap:8px;font-size:19px;min-height:44px}
+.flow{list-style:none;counter-reset:n;display:grid;gap:12px;padding:0;margin:14px 0 0;text-align:left}.flow li{counter-increment:n;position:relative;padding-left:46px;line-height:1.4;font-size:16px}.flow li::before{content:counter(n);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--t);display:grid;place-items:center;font-weight:700}.flow li b{display:block;font-size:17px}
+/* five cards: two wide, then three */
+@media(min-width:1001px){.pg.t .grid,.pg.a .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.pg.t li,.pg.a li{grid-column:span 2}#grid:not([data-s]) .pg.t li:nth-child(-n+2),#grid[data-s=""] .pg.t li:nth-child(-n+2),#grid:not([data-s]) .pg.a li:nth-child(-n+2),#grid[data-s=""] .pg.a li:nth-child(-n+2){grid-column:span 3}.pg.a .cv{aspect-ratio:16/9}}
+.foot .links a{color:var(--ink);font-weight:650}
+.cv img[src*="churn-c"]{object-fit:contain;background:#fff;padding:10px}.cv img[src*="jobs-c"]{object-position:top}
+.rail:has(.flow){height:auto}
+@media(max-width:820px){.say .go{gap:8px}.say .go .btn{padding:0 14px}.say .go .gh{margin-right:6px}.vw .ghb{font-size:0;gap:0}}

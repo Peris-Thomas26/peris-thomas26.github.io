@@ -10,7 +10,7 @@ if(mouse&&!calm)venn.addEventListener('pointermove',e=>{const r=venn.getBounding
   [['t',-22],['f',22],['a',-14]].forEach(([k,m])=>{const c=$('.c.'+k,venn);c.style.setProperty('--px',x*m);c.style.setProperty('--py',y*Math.abs(m))})});
 function pick(f){
   const apply=()=>$$('.pg').forEach(g=>{$$('li',g).forEach(l=>l.hidden=!!f&&!l.dataset.f.includes(f));g.hidden=!$('li:not([hidden])',g)});
-  venn.dataset.s=f;$$('.kw').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kw===f));setTimeout(()=>lite(''));$$('.node').forEach(n=>n.classList.toggle('off',!!f&&!n.dataset.f.includes(f)));
+  venn.dataset.s=$('#grid').dataset.s=f;$$('.kw').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kw===f));setTimeout(()=>lite(''));$$('.node').forEach(n=>n.classList.toggle('off',!!f&&!n.dataset.f.includes(f)));
   $$('[data-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pick===f));
   document.startViewTransition&&!calm?document.startViewTransition(apply):apply();
 }
@@ -121,7 +121,7 @@ const rnd=(i,s)=>{const v=Math.sin(i*127.1+s*311.7)*43758.5453;return v-Math.flo
 const CODE=["model.fit(X_train, y_train)","SELECT skill, COUNT(*) FROM jobs GROUP BY skill","df = df.drop_duplicates()","scores = cross_val_score(model, X, y, groups=recipe)","const [projects, setProjects] = useState([])","loss.backward()","labels = KMeans(n_clusters=4).fit_predict(X)","df.groupby('department')['pay'].median()","@app.get('/ideas')","await supabase.from('applications').insert(row)","cost = fuel * (1 - hedged)","y_pred = model.predict(X_test)","Range(\"B2\").Value = MatchStudent(scan)","optimizer.step()"];
 const ROWS=[[.13,26,0],[.24,-18,5],[.35,32,9],[.47,-22,2],[.58,28,7]];let WD=[];
 const price=i=>.5+.2*Math.sin(i*.13)+.12*Math.sin(i*.37+1)+.07*Math.sin(i*.9+2)+.05*(rnd(i,1)-.5),trend=x=>.5+.13*Math.sin(x*.0021)+.05*Math.sin(x*.0053+1);
-const fit=()=>{const q=Math.min(devicePixelRatio||1,2);VW=innerWidth;VH=innerHeight;cv.width=VW*q;cv.height=VH*q;cx.setTransform(q,0,0,q,0,0);cx.font='500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';WD=CODE.map(c=>cx.measureText(c).width+70);paint()};
+const fit=()=>{const q=1;/* drawn at normal resolution: the blur in style.css hides the difference and it runs faster */VW=innerWidth;VH=innerHeight;cv.width=VW*q;cv.height=VH*q;cx.setTransform(q,0,0,q,0,0);cx.font='500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';WD=CODE.map(c=>cx.measureText(c).width+70);paint()};
 function paint(){cx.clearRect(0,0,VW,VH);const t=T0;cx.lineJoin='round';
   /* tech */ cx.font='500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';cx.fillStyle=C.t;const sum=WD.reduce((a,b)=>a+b,0);
   ROWS.forEach(([y,v,s])=>{cx.globalAlpha=Math.min(.8,.27*em.t);let x=-(((t*v)%sum)+sum)%sum;for(let k=s;x<VW;k++){const n=k%CODE.length;if(x+WD[n]>0)cx.fillText(CODE[n],x,y*VH);x+=WD[n]}});
