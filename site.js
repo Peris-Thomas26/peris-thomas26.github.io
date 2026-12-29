@@ -116,7 +116,7 @@ addEventListener('scroll',mark,{passive:true});
 
 /* ---- background: three layers that keep running. Tech = code, finance = price chart, data = points with a fitted trend ---- */
 const cv=$('#field'),cx=cv.getContext('2d'),hush=$('#hush');let VW,VH,T0=40,tick0=0,going=!calm,ptr={x:-999,y:-999},off=0,focus='';
-const C={t:'#7fa3e8',f:'#9fbcf5',a:'#7fa3e8'},em={t:1,f:1,a:1};
+const C={t:'#b9a688',f:'#b9a688',a:'#b9a688'},em={t:1,f:1,a:1};
 const rnd=(i,s)=>{const v=Math.sin(i*127.1+s*311.7)*43758.5453;return v-Math.floor(v)};
 const CODE=["model.fit(X_train, y_train)","SELECT skill, COUNT(*) FROM jobs GROUP BY skill","df = df.drop_duplicates()","scores = cross_val_score(model, X, y, groups=recipe)","const [projects, setProjects] = useState([])","loss.backward()","labels = KMeans(n_clusters=4).fit_predict(X)","df.groupby('department')['pay'].median()","@app.get('/ideas')","await supabase.from('applications').insert(row)","cost = fuel * (1 - hedged)","y_pred = model.predict(X_test)","Range(\"B2\").Value = MatchStudent(scan)","optimizer.step()"];
 const ROWS=[[.13,26,0],[.24,-18,5],[.35,32,9],[.47,-22,2],[.58,28,7]];let WD=[];
