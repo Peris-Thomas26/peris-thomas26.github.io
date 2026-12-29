@@ -252,8 +252,6 @@ section.where{padding:0}.where p{margin-bottom:16px;font-size:18px}
 .lab span{display:block;line-height:1.25}
 @media(min-width:1001px){.pg.t .grid,.pg.f .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pg.t .cv,.pg.f .cv{aspect-ratio:16/9}}
 
-/* ---- blurred background. Change the two numbers to adjust strength ---- */
-#field{filter:blur(3px);opacity:.8}
 /* ---- GitHub ---- */
 .gh{width:20px;height:20px;fill:currentColor;stroke:none;flex:none}.btn .gh{margin-right:8px}.vw{width:100%}.vw .ghb{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--mist)}.vw .ghb svg,.tile:hover .vw .ghb svg{width:18px;height:18px;transform:none}
 .allgh{margin-top:28px}.allgh .btn{background:var(--panel);color:#fff;border-color:#fff}.allgh .btn:hover{background:#40455a}
