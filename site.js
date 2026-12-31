@@ -31,6 +31,8 @@ const put=()=>{const p=sb.firstElementChild;if(p){$$('video',p).forEach(v=>v.pau
 const load=()=>{put();const p=$('#p-'+ids[at]);$('#st').textContent=p.dataset.t;sb.append(p);sb.scrollTop=0;$('.rail:not([hidden])',p).dispatchEvent(new Event('scroll'))};
 const project=id=>{ids=$$('#grid li:not([hidden]) .tile').map(t=>t.dataset.open);if(!ids.includes(id))ids=[id];at=ids.indexOf(id);$('#sp').hidden=$('#sn').hidden=ids.length<2;load();show(sheet);$('.rail:not([hidden])',sb).dispatchEvent(new Event('scroll'))};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');b&&project(b.dataset.open)});
+/* a link such as ?project=elf opens that project straight away */
+{const id=new URLSearchParams(location.search).get('project');if(id&&$$('#grid .tile').some(t=>t.dataset.open===id))addEventListener('load',()=>project(id))}
 $('#sp').onclick=()=>{at=(at-1+ids.length)%ids.length;load()};$('#sn').onclick=()=>{at=(at+1)%ids.length;load()};
 sheet.addEventListener('close',put);
 $$('.media').forEach(m=>{
