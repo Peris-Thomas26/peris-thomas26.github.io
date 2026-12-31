@@ -274,3 +274,5 @@ section.where{padding:0}.where p{margin-bottom:16px;font-size:18px}
 .hush[hidden]{display:none}
 .pg h3::before{flex:none}
 .media,.fig{background:#f6f1e7}.bars i{background:var(--t)}.bars .hi i{background:var(--ink)}
+@media(min-width:1001px){.pg.f .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cv img[src*="elf-1"]{object-position:left}
